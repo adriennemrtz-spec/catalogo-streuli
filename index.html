@@ -13,7 +13,11 @@
             background-color: #f8f9fa;
             color: #333;
         }
-
+<div class="barra-superior">
+    <a href="https://rolandstreuli1.wordpress.com/memoria/" class="btn-volver">
+        ← Volver a Memoria
+    </a>
+</div>
     </a>
 </div>
         h1 {
@@ -110,6 +114,29 @@
             margin-top: 40px;
             font-style: italic;
         }
+    .barra-superior {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 16px;
+}
+
+.btn-volver {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #ffffff;
+    color: #2c3e50;
+    border: 1px solid #ced4da;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-volver:hover {
+    background-color: #e9ecef;
+    border-color: #adb5bd;
+}
     </style>
     
 </head>
